@@ -60,11 +60,11 @@
     },
     {
       "file": "chance0.csv",
-      "rows": 1025,
+      "rows": 1028,
       "first_date": "04/06/2026",
       "first_draw": "53000",
-      "last_date": "03/12/2026",
-      "last_draw": "54024"
+      "last_date": "04/12/2026",
+      "last_draw": "54027"
     }
   ],
   "mini": {
